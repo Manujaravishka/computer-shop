@@ -1,32 +1,45 @@
 @import "tailwindcss";
 
 @theme {
+ 
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+
   /* Backgrounds */
-  --color-background: #0b0b0b;        /* Soft black (not harsh) */
+  --color-background: #0b0b0b;
   --color-section: #111111;
   --color-card: #171717;
 
-  /* Brand / Primary (Muted Gold Yellow) */
-  --color-primary: #eab308;           /* Yellow-500 (professional) */
-  --color-primary-hover: #ca8a04;     /* Yellow-600 */
-  --color-primary-soft: #fef3c7;      /* Very soft highlight */
+  /* Brand / Primary */
+  --color-primary: #eab308;
+  --color-primary-hover: #ca8a04;
+  --color-primary-soft: #fef3c7;
 
   /* Text */
-  --color-text-main: #f9fafb;         /* Near white */
+  --color-text-main: #f9fafb;
   --color-text-secondary: #d1d5db;
   --color-text-muted: #9ca3af;
 
-  /* Buttons */
+  /* Buttons & Links */
   --color-btn-secondary: #1f2933;
   --color-btn-secondary-hover: #374151;
-
-  /* Links */
   --color-link: #eab308;
   --color-link-hover: #ca8a04;
 
   /* Borders */
   --color-border: #262626;
 
-  /* Subtle gold glow (very light) */
+  /* Subtle gold glow */
   --color-accent-glow: rgba(234, 179, 8, 0.15);
+}
+
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins);
+  }
 }
