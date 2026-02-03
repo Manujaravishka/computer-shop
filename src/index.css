@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #000000;
+}
+body {
+  margin: 0;
+}
