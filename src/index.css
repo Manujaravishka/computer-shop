@@ -1,15 +1,32 @@
-html {
-  scroll-behavior: smooth;
-}
+@import "tailwindcss";
 
-a {
-  color: white;
-  text-decoration: none;
-}
+@theme {
+  /* Backgrounds */
+  --color-background: #0b0b0b;        /* Soft black (not harsh) */
+  --color-section: #111111;
+  --color-card: #171717;
 
-a:hover {
-  color: #000000;
-}
-body {
-  margin: 0;
+  /* Brand / Primary (Muted Gold Yellow) */
+  --color-primary: #eab308;           /* Yellow-500 (professional) */
+  --color-primary-hover: #ca8a04;     /* Yellow-600 */
+  --color-primary-soft: #fef3c7;      /* Very soft highlight */
+
+  /* Text */
+  --color-text-main: #f9fafb;         /* Near white */
+  --color-text-secondary: #d1d5db;
+  --color-text-muted: #9ca3af;
+
+  /* Buttons */
+  --color-btn-secondary: #1f2933;
+  --color-btn-secondary-hover: #374151;
+
+  /* Links */
+  --color-link: #eab308;
+  --color-link-hover: #ca8a04;
+
+  /* Borders */
+  --color-border: #262626;
+
+  /* Subtle gold glow (very light) */
+  --color-accent-glow: rgba(234, 179, 8, 0.15);
 }
