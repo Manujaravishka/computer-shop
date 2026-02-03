@@ -1,24 +1,32 @@
-import Navbar from "./components/Navbar";
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+
+// Layout Components
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+
+// Page Components 
+// import Home from './pages/Home';
 
 function App() {
   return (
-    <div style={{ background: "#000000", minHeight: "100vh", color: "white" }}>
+    <Router>
+      <div className="min-h-screen bg-background text-text-main flex flex-col">
+        {/*  Navbar  */}
+        <Navbar />
 
-      <Navbar />
+        {/* (Routing) */}
+        <main className="flex-grow">
+          <Routes>
+            {/* <Route path="/" element={<Home />} /> */}
+            {/* example: <Route path="/products" element={<ProductsPage />} /> */}
+          </Routes>
+        </main>
 
-      <section id="home" style={{height:"100vh", padding:40}}>
-        <h1>Home</h1>
-      </section>
-
-      <section id="products" style={{height:"100vh", padding:40}}>
-        <h1>Products</h1>
-      </section>
-
-      <section id="contact" style={{height:"100vh", padding:40}}>
-        <h1>Contact</h1>
-      </section>
-
-    </div>
+        {/*  Footer  */}
+        <Footer />
+      </div>
+    </Router>
   );
 }
 
